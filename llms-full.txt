@@ -590,6 +590,27 @@ titleSize: big
 > Using Robot Framework with AI? **[Start here →](https://robotframework.org/ai)**
 ::
 
+::page-section{sticky-title title="References" width="default"}
+Companies and people who use Robot Framework, in their own words.
+
+:testimonial-references{share-href="https://docs.google.com/forms/d/e/1FAIpQLSeCAGUcK_exV_kR6_cryoowgJ4ISXEuCX-bCtgjGxD0BRkzKw/viewform"}
+
+#### Trusted by
+
+These [Robot Framework Foundation](https://robotframework.org/foundation) members, among many other organizations:
+
+  :::sponsor-banner
+  ---
+  monochrome: true
+  folder: references
+  scale: "1.7"
+  size: sm
+  ---
+  :::
+::
+
+:divider
+
 ::page-section{sticky-title width="narrow"}
   :::item-row{same-height list-type="wrapping"}
   :event-calendar{max-width="40" max-width-mobile="100"}

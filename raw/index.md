@@ -14,6 +14,33 @@
 
 </hero-banner>
 
+<page-section width="default" title="References" :sticky-title="true">
+
+Companies and people who use Robot Framework, in their own words.
+
+<testimonial-references share-href="https://docs.google.com/forms/d/e/1FAIpQLSeCAGUcK_exV_kR6_cryoowgJ4ISXEuCX-bCtgjGxD0BRkzKw/viewform">
+
+
+
+</testimonial-references>
+
+#### Trusted by
+
+These [Robot Framework Foundation](/foundation) members, among many other organizations:
+
+<sponsor-banner :monochrome="true" folder="references" scale="1.7" size="sm">
+
+
+
+</sponsor-banner>
+</page-section>
+
+<divider>
+
+
+
+</divider>
+
 <page-section width="narrow" :sticky-title="true">
 <item-row :same-height="true" list-type="wrapping">
 <event-calendar max-width="40" max-width-mobile="100">
