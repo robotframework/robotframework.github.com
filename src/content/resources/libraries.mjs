@@ -348,5 +348,11 @@ export default () => ([
     href: 'https://github.com/Nilsty/robotframework-terraformlibrary',
     description: 'A library providing Infrastructure as Code capabilities via Terraform and OpenTofu',
     tags: ['cloud', 'infrastructure']
+  },
+  {
+    name: 'ManinaLibrary',
+    href: 'https://github.com/Manina-AI/robotframework-maninalibrary',
+    description: 'Find and tap Android and iOS elements by plain-language description with a vision model: canvases, unlabelled icons, links inside a sentence. On top of AppiumLibrary or uiautomator2.',
+    tags: ['mobile', 'ui']
   }
 ])
