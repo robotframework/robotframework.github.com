@@ -348,5 +348,11 @@ export default () => ([
     href: 'https://github.com/Nilsty/robotframework-terraformlibrary',
     description: 'A library providing Infrastructure as Code capabilities via Terraform and OpenTofu',
     tags: ['cloud', 'infrastructure']
+  },
+  {
+    name: 'Paymos Library',
+    href: 'https://github.com/Paymos-labs/robotframework-paymos',
+    description: 'Zero-dependency Robot Framework library for <a href="https://paymos.io/docs/testing" target="_blank">Paymos</a> custodial crypto payments, sandbox simulations, Hosted Checkout validation, and HMAC-SHA256 webhook verification. Available on <a href="https://pypi.org/project/robotframework-paymos/" target="_blank">PyPI</a>.',
+    tags: ['api', 'payments', 'testing']
   }
 ])
